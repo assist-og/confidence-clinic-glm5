@@ -1,0 +1,1938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confidence Clinic | Dr. James Harlow MD - Vasectomy Specialist</title>
+    <meta name="description" content="Board-certified urologist specializing in safe, effective vasectomy procedures. Over 4,200 successful procedures. Book your free consultation today.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --red: #D0021B;
+            --red-dark: #A50015;
+            --navy: #1A1A1A;
+            --gray-600: #666666;
+            --gray-400: #999999;
+            --gray-100: #F8F8F8;
+            --gray-border: #E5E5E5;
+            --white: #FFFFFF;
+            --gold: #F5A623;
+            --green: #22C55E;
+            --serif: 'Playfair Display', Georgia, serif;
+            --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --max-width: 1160px;
+        }
+        
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--sans);
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--navy);
+            background: var(--white);
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: var(--sans);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        
+        .serif {
+            font-family: var(--serif);
+        }
+        
+        .serif-italic {
+            font-family: var(--serif);
+            font-style: italic;
+        }
+        
+        .text-accent {
+            color: var(--red);
+        }
+        
+        .eyebrow {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--red);
+            margin-bottom: 12px;
+        }
+        
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 16px 32px;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: all 0.2s ease;
+            font-family: var(--sans);
+        }
+        
+        .btn-primary {
+            background: var(--red);
+            color: var(--white);
+            border-color: var(--red);
+        }
+        
+        .btn-primary:hover {
+            background: var(--red-dark);
+            border-color: var(--red-dark);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(208, 2, 27, 0.3);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: var(--navy);
+            border-color: var(--gray-border);
+        }
+        
+        .btn-outline:hover {
+            border-color: var(--red);
+            color: var(--red);
+        }
+        
+        .btn-white {
+            background: var(--white);
+            color: var(--red);
+            border-color: var(--white);
+        }
+        
+        .btn-white:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+        }
+        
+        .btn-full {
+            width: 100%;
+        }
+        
+        /* Stars */
+        .stars {
+            color: var(--gold);
+            font-size: 14px;
+            letter-spacing: 2px;
+        }
+        
+        /* HEADER */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--white);
+            height: 72px;
+            z-index: 1000;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+        }
+        
+        .header .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100%;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .logo-mark {
+            width: 40px;
+            height: 40px;
+            background: var(--red);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-family: var(--serif);
+            font-weight: 700;
+            font-size: 18px;
+        }
+        
+        .logo-text {
+            font-weight: 700;
+            font-size: 15px;
+            color: var(--navy);
+        }
+        
+        .logo-text span {
+            display: block;
+            font-weight: 400;
+            font-size: 12px;
+            color: var(--gray-400);
+        }
+        
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+        
+        .header-phone {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--red);
+            font-weight: 600;
+            font-size: 15px;
+        }
+        
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+        }
+        
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--navy);
+            margin: 5px 0;
+            transition: 0.3s;
+        }
+        
+        /* HERO */
+        .hero {
+            padding: 140px 0 80px;
+            background: linear-gradient(180deg, #FFFBF7 0%, var(--white) 100%);
+        }
+        
+        .hero .container {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+        
+        .hero-content {
+            flex: 1;
+        }
+        
+        .hero-image {
+            flex: 0 0 45%;
+            position: relative;
+        }
+        
+        .hero-image img {
+            width: 100%;
+            height: 520px;
+            object-fit: cover;
+            border-radius: 16px;
+        }
+        
+        .trust-badges {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+        
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--white);
+            border: 1px solid var(--gray-border);
+            border-radius: 20px;
+            padding: 6px 14px;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--gray-600);
+        }
+        
+        .hero h1 {
+            font-size: 46px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.15;
+        }
+        
+        .hero h1 .serif-italic {
+            color: var(--red);
+        }
+        
+        .hero-subtitle {
+            font-size: 17px;
+            color: var(--gray-600);
+            line-height: 1.7;
+            margin-bottom: 32px;
+            max-width: 500px;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        
+        .hero-trust {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            font-size: 14px;
+            color: var(--gray-600);
+        }
+        
+        .hero-trust span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        
+        .hero-trust .check {
+            color: var(--green);
+            font-weight: 700;
+        }
+        
+        /* STATS */
+        .stats {
+            padding: 48px 0;
+            background: var(--white);
+            border-top: 1px solid var(--gray-border);
+            border-bottom: 1px solid var(--gray-border);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 32px;
+            text-align: center;
+        }
+        
+        .stat {
+            position: relative;
+        }
+        
+        .stat:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: -16px;
+            top: 10%;
+            height: 80%;
+            width: 1px;
+            background: var(--gray-border);
+        }
+        
+        .stat-number {
+            font-size: 40px;
+            font-weight: 700;
+            color: var(--navy);
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            color: var(--gray-600);
+            font-weight: 500;
+        }
+        
+        /* PROBLEM SECTION */
+        .problem {
+            padding: 100px 0;
+            background: var(--white);
+        }
+        
+        .problem .container {
+            max-width: 800px;
+            text-align: center;
+        }
+        
+        .problem h2 {
+            font-size: 36px;
+            margin-bottom: 24px;
+        }
+        
+        .problem h2 .serif-italic {
+            color: var(--red);
+        }
+        
+        .problem p {
+            font-size: 17px;
+            color: var(--gray-600);
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+        
+        .problem-checks {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            margin-top: 32px;
+            flex-wrap: wrap;
+        }
+        
+        .problem-check {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            text-align: left;
+        }
+        
+        .problem-check .icon {
+            width: 22px;
+            height: 22px;
+            color: var(--green);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        
+        .problem-check span {
+            font-size: 15px;
+            color: var(--gray-600);
+        }
+        
+        /* TRUST VALUE ROW */
+        .trust-values {
+            padding: 80px 0;
+            background: var(--gray-100);
+        }
+        
+        .trust-values-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 32px;
+        }
+        
+        .trust-value {
+            text-align: center;
+            padding: 32px 20px;
+        }
+        
+        .trust-value .icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 16px;
+            color: var(--red);
+        }
+        
+        .trust-value h3 {
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        
+        .trust-value p {
+            font-size: 14px;
+            color: var(--gray-600);
+        }
+        
+        /* TESTIMONIALS */
+        .testimonials {
+            padding: 100px 0;
+            background: var(--white);
+        }
+        
+        .testimonials-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        
+        .testimonials-header h2 {
+            font-size: 36px;
+        }
+        
+        .testimonials-header h2 strong {
+            color: var(--red);
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 40px;
+        }
+        
+        .testimonial-card {
+            background: var(--white);
+            border: 1px solid var(--gray-border);
+            border-radius: 12px;
+            padding: 28px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        }
+        
+        .testimonial-card .stars {
+            margin-bottom: 12px;
+        }
+        
+        .testimonial-card p {
+            font-size: 15px;
+            color: var(--gray-600);
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .testimonial-author img {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        
+        .testimonial-author .name {
+            font-weight: 600;
+            font-size: 15px;
+        }
+        
+        .testimonial-author .verified {
+            font-size: 12px;
+            color: var(--green);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        
+        /* FEATURE SECTIONS */
+        .feature {
+            padding: 100px 0;
+        }
+        
+        .feature:nth-child(even) {
+            background: var(--gray-100);
+        }
+        
+        .feature .container {
+            display: flex;
+            align-items: center;
+            gap: 64px;
+        }
+        
+        .feature.reverse .container {
+            flex-direction: row-reverse;
+        }
+        
+        .feature-image {
+            flex: 0 0 48%;
+        }
+        
+        .feature-image img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+        
+        .feature-content {
+            flex: 1;
+        }
+        
+        .feature-content h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        
+        .feature-content h2 .serif-italic {
+            color: var(--red);
+        }
+        
+        .feature-content p {
+            font-size: 16px;
+            color: var(--gray-600);
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+        
+        .feature-checks {
+            list-style: none;
+            margin-bottom: 28px;
+        }
+        
+        .feature-checks li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 6px 0;
+            font-size: 15px;
+            color: var(--gray-600);
+        }
+        
+        .feature-checks li .check {
+            width: 20px;
+            height: 20px;
+            color: var(--green);
+            flex-shrink: 0;
+        }
+        
+        /* TEAM STRIP */
+        .team {
+            padding: 80px 0;
+            background: var(--white);
+        }
+        
+        .team-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 48px;
+        }
+        
+        /* TRUST PILLARS */
+        .trust-pillars {
+            padding: 100px 0;
+            background: var(--gray-100);
+        }
+        
+        .trust-pillars-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        
+        .trust-pillars-header h2 {
+            font-size: 36px;
+        }
+        
+        .trust-pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+        
+        .trust-pillar {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 36px 28px;
+        }
+        
+        .trust-pillar .icon {
+            width: 40px;
+            height: 40px;
+            color: var(--red);
+            margin-bottom: 20px;
+        }
+        
+        .trust-pillar h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .trust-pillar p {
+            font-size: 15px;
+            color: var(--gray-600);
+            line-height: 1.7;
+        }
+        
+        /* PROCESS */
+        .process {
+            padding: 100px 0;
+            background: var(--white);
+        }
+        
+        .process-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+        
+        .process-header h2 {
+            font-size: 36px;
+        }
+        
+        .process-header h2 .serif-italic {
+            color: var(--red);
+        }
+        
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+        
+        .process-step {
+            background: var(--gray-100);
+            border-radius: 12px;
+            padding: 36px 28px;
+            text-align: center;
+        }
+        
+        .process-step .number {
+            width: 40px;
+            height: 40px;
+            background: var(--red);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 16px;
+            margin: 0 auto 20px;
+        }
+        
+        .process-step .icon {
+            width: 48px;
+            height: 48px;
+            color: var(--red);
+            margin: 0 auto 16px;
+        }
+        
+        .process-step h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .process-step p {
+            font-size: 14px;
+            color: var(--gray-600);
+            line-height: 1.6;
+        }
+        
+        /* FEATURED TESTIMONIAL */
+        .featured-testimonial {
+            padding: 100px 0;
+            background: var(--gray-100);
+        }
+        
+        .featured-testimonial .container {
+            max-width: 800px;
+            text-align: center;
+        }
+        
+        .featured-testimonial blockquote {
+            font-family: var(--serif);
+            font-size: 28px;
+            font-style: italic;
+            line-height: 1.5;
+            margin-bottom: 24px;
+        }
+        
+        .featured-testimonial .author {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--gray-600);
+        }
+        
+        /* DOCTOR */
+        .doctor {
+            padding: 100px 0;
+            background: var(--white);
+        }
+        
+        .doctor .container {
+            display: flex;
+            align-items: center;
+            gap: 64px;
+        }
+        
+        .doctor-image {
+            flex: 0 0 45%;
+        }
+        
+        .doctor-image img {
+            width: 100%;
+            height: 520px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+        
+        .doctor-content {
+            flex: 1;
+        }
+        
+        .doctor-content h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        
+        .doctor-content h2 .serif-italic {
+            color: var(--red);
+        }
+        
+        .doctor-content p {
+            font-size: 16px;
+            color: var(--gray-600);
+            line-height: 1.7;
+            margin-bottom: 16px;
+        }
+        
+        .credentials {
+            list-style: none;
+            margin-bottom: 28px;
+        }
+        
+        .credentials li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 8px 0;
+            font-size: 15px;
+            color: var(--gray-600);
+        }
+        
+        .credentials li .icon {
+            width: 20px;
+            height: 20px;
+            color: var(--red);
+            flex-shrink: 0;
+        }
+        
+        /* SUCCESS COUNTER */
+        .success-counter {
+            padding: 72px 0;
+            background: var(--navy);
+            text-align: center;
+        }
+        
+        .success-counter h2 {
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 8px;
+        }
+        
+        .success-counter h2 .serif-italic {
+            font-family: var(--serif);
+            font-style: italic;
+        }
+        
+        .success-counter p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        /* SECOND PROOF */
+        .second-proof {
+            padding: 100px 0;
+            background: var(--white);
+        }
+        
+        .second-proof-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        
+        .second-proof-header h2 {
+            font-size: 36px;
+        }
+        
+        .second-proof-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+        
+        .second-proof-card {
+            display: flex;
+            gap: 24px;
+            background: var(--gray-100);
+            border-radius: 12px;
+            padding: 32px;
+        }
+        
+        .second-proof-card img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+        
+        .second-proof-card .stars {
+            margin-bottom: 12px;
+        }
+        
+        .second-proof-card blockquote {
+            font-size: 15px;
+            color: var(--gray-600);
+            line-height: 1.7;
+            margin-bottom: 12px;
+            font-style: italic;
+        }
+        
+        .second-proof-card .name {
+            font-weight: 600;
+            font-size: 15px;
+        }
+        
+        /* FAQ */
+        .faq {
+            padding: 100px 0;
+            background: var(--gray-100);
+        }
+        
+        .faq-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        
+        .faq-header h2 {
+            font-size: 36px;
+        }
+        
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background: var(--white);
+            border-radius: 8px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            border: 1px solid var(--gray-border);
+        }
+        
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 24px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 16px;
+            color: var(--navy);
+            width: 100%;
+            text-align: left;
+            background: none;
+            border: none;
+            font-family: var(--sans);
+        }
+        
+        .faq-question:hover {
+            color: var(--red);
+        }
+        
+        .faq-question .icon {
+            width: 24px;
+            height: 24px;
+            color: var(--red);
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .faq-answer-inner {
+            padding: 0 24px 20px;
+            font-size: 15px;
+            color: var(--gray-600);
+            line-height: 1.7;
+        }
+        
+        .faq-item.active .faq-question .icon {
+            transform: rotate(45deg);
+        }
+        
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+        }
+        
+        /* FINAL CTA */
+        .final-cta {
+            padding: 100px 0;
+            background: var(--red);
+        }
+        
+        .final-cta .container {
+            max-width: 700px;
+        }
+        
+        .final-cta h2 {
+            font-size: 40px;
+            font-weight: 700;
+            color: var(--white);
+            line-height: 1.2;
+            margin-bottom: 24px;
+        }
+        
+        .final-cta-checks {
+            list-style: none;
+            margin-bottom: 36px;
+        }
+        
+        .final-cta-checks li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 8px 0;
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.95);
+        }
+        
+        .final-cta-checks li .check {
+            width: 20px;
+            height: 20px;
+            color: var(--white);
+            flex-shrink: 0;
+        }
+        
+        .final-cta-buttons {
+            display: flex;
+            gap: 16px;
+        }
+        
+        /* FOOTER */
+        .footer {
+            background: var(--navy);
+            padding: 64px 0 32px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+        
+        .footer-brand .logo-mark {
+            margin-bottom: 16px;
+        }
+        
+        .footer-brand p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 20px;
+        }
+        
+        .footer-social {
+            display: flex;
+            gap: 12px;
+        }
+        
+        .footer-social a {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255, 255, 255, 0.7);
+            transition: all 0.2s ease;
+        }
+        
+        .footer-social a:hover {
+            border-color: var(--red);
+            color: var(--red);
+        }
+        
+        .footer-col h4 {
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+        
+        .footer-col ul {
+            list-style: none;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-col ul a {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.6);
+            transition: color 0.2s ease;
+        }
+        
+        .footer-col ul a:hover {
+            color: var(--white);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 24px;
+            text-align: center;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.5);
+        }
+        
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 1024px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero .container {
+                gap: 40px;
+            }
+            
+            .feature .container,
+            .feature.reverse .container {
+                gap: 40px;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .stat:not(:last-child)::after {
+                display: none;
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .trust-values-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header .btn {
+                display: none;
+            }
+            
+            .header-phone {
+                display: none;
+            }
+            
+            .hamburger {
+                display: block;
+            }
+            
+            .hero {
+                padding: 100px 0 60px;
+            }
+            
+            .hero .container {
+                flex-direction: column;
+                gap: 32px;
+            }
+            
+            .hero-image {
+                flex: auto;
+                width: 100%;
+            }
+            
+            .hero-image img {
+                height: 320px;
+            }
+            
+            .hero h1 {
+                font-size: 30px;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+            }
+            
+            .hero-buttons .btn {
+                width: 100%;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+            
+            .stat-number {
+                font-size: 32px;
+            }
+            
+            .problem h2,
+            .testimonials-header h2,
+            .trust-pillars-header h2,
+            .process-header h2,
+            .faq-header h2,
+            .second-proof-header h2 {
+                font-size: 28px;
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .trust-values-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .feature .container,
+            .feature.reverse .container {
+                flex-direction: column;
+                gap: 32px;
+            }
+            
+            .feature-image {
+                flex: auto;
+                width: 100%;
+            }
+            
+            .feature-image img {
+                height: 280px;
+            }
+            
+            .feature-content h2 {
+                font-size: 26px;
+            }
+            
+            .trust-pillars-grid,
+            .process-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .doctor .container {
+                flex-direction: column;
+                gap: 32px;
+            }
+            
+            .doctor-image {
+                flex: auto;
+                width: 100%;
+            }
+            
+            .doctor-image img {
+                height: 360px;
+            }
+            
+            .doctor-content h2 {
+                font-size: 26px;
+            }
+            
+            .second-proof-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .second-proof-card {
+                flex-direction: column;
+                text-align: center;
+                align-items: center;
+            }
+            
+            .final-cta h2 {
+                font-size: 30px;
+            }
+            
+            .final-cta-buttons {
+                flex-direction: column;
+            }
+            
+            .final-cta-buttons .btn {
+                width: 100%;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+            
+            .section-padding {
+                padding: 64px 0;
+            }
+            
+            .problem,
+            .testimonials,
+            .trust-values,
+            .feature,
+            .team,
+            .trust-pillars,
+            .process,
+            .featured-testimonial,
+            .doctor,
+            .second-proof,
+            .faq,
+            .final-cta {
+                padding: 64px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container">
+        <a href="#" class="logo">
+            <div class="logo-mark">CC</div>
+            <div class="logo-text">
+                CONFIDENCE CLINIC
+                <span>Dr. James Harlow MD</span>
+            </div>
+        </a>
+        <div class="header-right">
+            <a href="tel:5558001234" class="header-phone">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                (555) 800-1234
+            </a>
+            <a href="#book" class="btn btn-primary">Book a Call</a>
+            <button class="hamburger" onclick="this.classList.toggle('active')" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <div class="trust-badges">
+                <div class="trust-badge">
+                    <span class="stars">★★★★★</span>
+                    <span>4.9 Google</span>
+                </div>
+                <div class="trust-badge">✓ Board Certified</div>
+                <div class="trust-badge">
+                    <span class="stars">★★★★★</span>
+                    <span>18k+ Reviews</span>
+                </div>
+            </div>
+            <h1>Feel <span class="serif-italic">confident & free</span> knowing your family planning is secure</h1>
+            <p class="hero-subtitle">Take control of your future with a safe, proven vasectomy from a board-certified urologist with 15+ years of experience. Trusted by thousands of men nationwide.</p>
+            <div class="hero-buttons">
+                <a href="#book" class="btn btn-primary">Book a Call</a>
+                <a href="#process" class="btn btn-outline">Learn More</a>
+            </div>
+            <div class="hero-trust">
+                <span><span class="check">✓</span> No-scalpel technique</span>
+                <span><span class="check">✓</span> Same-day recovery</span>
+                <span><span class="check">✓</span> 15+ years experience</span>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&h=550&fit=crop&crop=top" alt="Professional medical consultation">
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat">
+                <div class="stat-number">4,200+</div>
+                <div class="stat-label">Procedures Completed</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Board Certified</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">15+</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">1.5%</div>
+                <div class="stat-label">Complication Rate</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROBLEM SECTION -->
+<section class="problem">
+    <div class="container">
+        <p class="eyebrow">Why It Matters</p>
+        <h2>Avoid pain & regret by choosing the <span class="serif-italic">right vasectomy doctor</span></h2>
+        <p>Not all vasectomies are created equal. A poorly performed procedure can lead to chronic pain, failure, and lasting regret. Choosing a board-certified urologist with specialized training ensures you get a safe, effective, and comfortable experience—the first time.</p>
+        <p>Your family planning decision is too important to leave to chance. Choose a specialist who performs this procedure every single day.</p>
+        <div class="problem-checks">
+            <div class="problem-check">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                <span>No-scalpel technique minimizes discomfort</span>
+            </div>
+            <div class="problem-check">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                <span>Fellowship-trained urologist</span>
+            </div>
+            <div class="problem-check">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                <span>99.9% effectiveness rate</span>
+            </div>
+            <div class="problem-check">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                <span>Thousands of successful procedures</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TRUST VALUE ROW -->
+<section class="trust-values">
+    <div class="container">
+        <div class="trust-values-grid">
+            <div class="trust-value">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <h3>Specialist Focus</h3>
+                <p>100% of our practice is dedicated to men's reproductive health and vasectomy procedures.</p>
+            </div>
+            <div class="trust-value">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                <h3>Low-Stress Process</h3>
+                <p>From consultation to recovery, we've designed every step to be simple and stress-free.</p>
+            </div>
+            <div class="trust-value">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <h3>Discreet Care</h3>
+                <p>Your privacy matters. Our private practice ensures confidential, personalized attention.</p>
+            </div>
+            <div class="trust-value">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                <h3>Fast Recovery</h3>
+                <p>Most patients return to normal activities within 48 hours with our advanced technique.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+    <div class="container">
+        <div class="testimonials-header">
+            <p class="eyebrow">Patient Stories</p>
+            <h2>Join <strong>10,300+</strong> men fully in control of their family planning</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <span class="stars">★★★★★</span>
+                <p>"I was nervous going in, but Dr. Harlow made the whole process so easy. Barely felt a thing and was back to normal within days. Highly recommend."</p>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Michael R.">
+                    <div>
+                        <div class="name">Michael R.</div>
+                        <div class="verified">✓ Verified Patient</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <span class="stars">★★★★★</span>
+                <p>"Best decision I ever made. My wife and I had been on the fence for years. The staff was incredibly professional and the procedure took less than 30 minutes."</p>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face" alt="James T.">
+                    <div>
+                        <div class="name">James T.</div>
+                        <div class="verified">✓ Verified Patient</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <span class="stars">★★★★★</span>
+                <p>"Dr. Harlow took the time to explain everything and answered all of my questions. The no-scalpel technique made a huge difference in my recovery."</p>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="David K.">
+                    <div>
+                        <div class="name">David K.</div>
+                        <div class="verified">✓ Verified Patient</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <span class="stars">★★★★★</span>
+                <p>"I've recommended Confidence Clinic to all my friends. Painless, professional, and the peace of mind is priceless. I wish I had done this years ago."</p>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1599566150163-29194dcabd9c?w=100&h=100&fit=crop&crop=face" alt="Robert S.">
+                    <div>
+                        <div class="name">Robert S.</div>
+                        <div class="verified">✓ Verified Patient</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <span class="stars">★★★★★</span>
+                <p>"I was back at work the next day—no joke. The recovery was way easier than I expected. Dr. Harlow is the real deal. Don't hesitate."</p>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&h=100&fit=crop&crop=face" alt="Chris M.">
+                    <div>
+                        <div class="name">Chris M.</div>
+                        <div class="verified">✓ Verified Patient</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <span class="stars">★★★★★</span>
+                <p>"After researching dozens of clinics, I chose Confidence Clinic. The experience was top-notch from consultation to follow-up. Feel so relieved now."</p>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=100&h=100&fit=crop&crop=face" alt="Andrew L.">
+                    <div>
+                        <div class="name">Andrew L.</div>
+                        <div class="verified">✓ Verified Patient</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center;">
+            <a href="#book" class="btn btn-primary">Book a Call</a>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURE 1 -->
+<section class="feature">
+    <div class="container">
+        <div class="feature-image">
+            <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=600&h=450&fit=crop" alt="Safe vasectomy procedure">
+        </div>
+        <div class="feature-content">
+            <p class="eyebrow">Safety First</p>
+            <h2>Safe, reliable vasectomy from a trained urologist—<span class="serif-italic">avoid pain and failure</span></h2>
+            <p>Unlike general practitioners who may perform vasectomies occasionally, Dr. Harlow specializes in men's urological health. His expertise means fewer complications, less pain, and a procedure you can trust.</p>
+            <ul class="feature-checks">
+                <li>
+                    <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    Board-certified urologist with fellowship training
+                </li>
+                <li>
+                    <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    State-of-the-art facility and equipment
+                </li>
+                <li>
+                    <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    Comprehensive follow-up care included
+                </li>
+            </ul>
+            <a href="#book" class="btn btn-primary">Book a Call</a>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURE 2 -->
+<section class="feature reverse">
+    <div class="container">
+        <div class="feature-image">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=450&fit=crop" alt="No-scalpel vasectomy">
+        </div>
+        <div class="feature-content">
+            <p class="eyebrow">No-Scalpel Technique</p>
+            <h2>Fast, painless no-scalpel treatment for a lifetime of <span class="serif-italic">freedom & peace of mind</span></h2>
+            <p>Our advanced no-scalpel technique means no stitches, minimal bruising, and a procedure that takes under 30 minutes. Most patients describe the experience as far less uncomfortable than a dental visit.</p>
+            <ul class="feature-checks">
+                <li>
+                    <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    No scalpel, no stitches, no needles
+                </li>
+                <li>
+                    <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    Under 30 minutes from start to finish
+                </li>
+                <li>
+                    <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    Local anesthesia—fully awake and comfortable
+                </li>
+            </ul>
+            <a href="#book" class="btn btn-primary">Book a Call</a>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURE 3 -->
+<section class="feature">
+    <div class="container">
+        <div class="feature-image">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=450&fit=crop" alt="Quick recovery">
+        </div>
+        <div class="feature-content">
+            <p class="eyebrow">Rapid Recovery</p>
+            <h2>Discreet, rapid recovery so you're <span class="serif-italic">back to work & life the same day</span></h2>
+            <p>Most of our patients return to desk jobs within 24-48 hours. Physical activities can typically resume within a week. We provide clear aftercare instructions so you know exactly what to expect.</p>
+            <ul class="feature-checks">
+                <li>
+                    <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    Return to desk work within 24-48 hours
+                </li>
+                <li>
+                    <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    Resume exercise within 5-7 days
+                </li>
+                <li>
+                    <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    Detailed aftercare guide provided
+                </li>
+            </ul>
+            <a href="#book" class="btn btn-primary">Book a Call</a>
+        </div>
+    </div>
+</section>
+
+<!-- TEAM STRIP -->
+<section class="team">
+    <div class="container">
+        <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1200&h=300&fit=crop" alt="Confidence Clinic medical team" class="team-image">
+    </div>
+</section>
+
+<!-- TRUST PILLARS -->
+<section class="trust-pillars">
+    <div class="container">
+        <div class="trust-pillars-header">
+            <p class="eyebrow">Why Choose Us</p>
+            <h2>The Confidence Clinic difference</h2>
+        </div>
+        <div class="trust-pillars-grid">
+            <div class="trust-pillar">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <h3>Board-Certified Expertise</h3>
+                <p>Dr. James Harlow is a fellowship-trained, board-certified urologist specializing exclusively in men's reproductive health. This focused expertise translates to better outcomes and fewer complications.</p>
+            </div>
+            <div class="trust-pillar">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <h3>Transparent Process</h3>
+                <p>From your first consultation through your final follow-up, you'll know exactly what to expect. No surprises, no hidden fees, and clear communication at every step of your journey.</p>
+            </div>
+            <div class="trust-pillar">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                <h3>Proven Outcomes</h3>
+                <p>With over 4,200 successful procedures and a complication rate well below the national average, our track record speaks for itself. Your safety and satisfaction are our priorities.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+    <div class="container">
+        <div class="process-header">
+            <p class="eyebrow">How It Works</p>
+            <h2>Clear & transparent <span class="serif-italic">3-step process</span> from consultation to recovery</h2>
+        </div>
+        <div class="process-grid">
+            <div class="process-step">
+                <div class="number">1</div>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <h3>Book Your Consultation</h3>
+                <p>Schedule a free consultation with Dr. Harlow. We'll answer all your questions and ensure this is the right choice for you.</p>
+            </div>
+            <div class="process-step">
+                <div class="number">2</div>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                <h3>Painless No-Scalpel Procedure</h3>
+                <p>A quick, comfortable 20-30 minute procedure using advanced no-scalpel techniques. Minimal discomfort guaranteed.</p>
+            </div>
+            <div class="process-step">
+                <div class="number">3</div>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <h3>Easy Recovery & Confirmation</h3>
+                <p>Rest at home with our aftercare guide. At 3 months, a simple test confirms success. You're set for life.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURED TESTIMONIAL -->
+<section class="featured-testimonial">
+    <div class="container">
+        <blockquote>"I spent weeks researching and Confidence Clinic was the clear winner. Dr. Harlow was professional, reassuring, and incredibly skilled. The procedure was quick and virtually painless. My only regret is not doing it sooner."</blockquote>
+        <p class="author">— Steven P., verified patient</p>
+    </div>
+</section>
+
+<!-- DOCTOR -->
+<section class="doctor">
+    <div class="container">
+        <div class="doctor-image">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&h=550&fit=crop&crop=top" alt="Dr. James Harlow MD">
+        </div>
+        <div class="doctor-content">
+            <p class="eyebrow">Meet Dr. James Harlow</p>
+            <h2>Certified urologist with <span class="serif-italic">15+ years of expertise</span> in men's health</h2>
+            <p>Dr. James Harlow is a board-certified urologist with over 15 years of clinical experience specializing in men's reproductive health. He completed his fellowship at a top-tier academic medical center and has performed thousands of successful vasectomies.</p>
+            <p>His patient-first approach combines technical excellence with genuine care, ensuring every patient feels informed, comfortable, and confident in their decision.</p>
+            <ul class="credentials">
+                <li>
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                    Board Certified Urologist
+                </li>
+                <li>
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                    Fellowship Trained in Male Reproductive Medicine
+                </li>
+                <li>
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                    4,200+ Successful Procedures
+                </li>
+                <li>
+                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                    Published Researcher in Urology Journals
+                </li>
+            </ul>
+            <a href="#book" class="btn btn-primary">Book a Call</a>
+        </div>
+    </div>
+</section>
+
+<!-- SUCCESS COUNTER -->
+<section class="success-counter">
+    <div class="container">
+        <h2><span class="serif-italic">5,400+</span> successful vasectomies and counting</h2>
+        <p>Trusted by men across the nation for safe, effective family planning</p>
+    </div>
+</section>
+
+<!-- SECOND PROOF -->
+<section class="second-proof">
+    <div class="container">
+        <div class="second-proof-header">
+            <p class="eyebrow">More Patient Stories</p>
+            <h2>Real results from real patients</h2>
+        </div>
+        <div class="second-proof-grid">
+            <div class="second-proof-card">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&h=100&fit=crop&crop=face" alt="Steven P.">
+                <div>
+                    <span class="stars">★★★★★</span>
+                    <blockquote>"I traveled across the state to see Dr. Harlow because his reputation was that good. Worth every mile. The entire team treated me with respect and professionalism."</blockquote>
+                    <p class="name">Steven P.</p>
+                </div>
+            </div>
+            <div class="second-proof-card">
+                <img src="https://images.unsplash.com/photo-1528892952291-009c663ce843?w=100&h=100&fit=crop&crop=face" alt="Marcus W.">
+                <div>
+                    <span class="stars">★★★★★</span>
+                    <blockquote>"My biggest fear was pain, and honestly? There was almost none. The no-scalpel approach at Confidence Clinic is the gold standard. Don't overthink it."</blockquote>
+                    <p class="name">Marcus W.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+    <div class="container">
+        <div class="faq-header">
+            <p class="eyebrow">Got Questions?</p>
+            <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question">
+                    If I have insurance, why should I consider paying out of pocket?
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">Many patients choose to pay out of pocket for the convenience, privacy, and speed of scheduling. With insurance, you may face long wait times, referral requirements, and limited provider choice. Our transparent pricing ensures no surprise bills, and you can often schedule within days rather than weeks.</div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    How much does a vasectomy cost?
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">Our all-inclusive pricing covers the consultation, procedure, and follow-up care. We offer transparent, competitive rates with no hidden fees. Contact us for a personalized quote. Payment plans are available to fit your budget.</div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    Is a vasectomy painful?
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">Most patients report minimal discomfort—comparable to a light pinch. Our no-scalpel, no-needle technique uses a topical anesthetic spray and gentle local anesthesia. Many patients are surprised by how comfortable the experience is. Post-procedure, mild soreness typically resolves within 2-3 days with over-the-counter pain relievers.</div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    How long is recovery before I can return to work or sexual activities?
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">Most patients return to desk work within 24-48 hours. Light physical activity can resume after about 5-7 days. Sexual activity is typically fine after about one week. Strenuous exercise and heavy lifting should wait 2 weeks. We'll provide detailed recovery guidelines tailored to your lifestyle.</div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can a vasectomy be reversed?
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">While vasectomy reversal is possible, it's a more complex and costly procedure with variable success rates. A vasectomy should be considered a permanent decision. During your consultation, Dr. Harlow will discuss all aspects to ensure you're fully confident in your choice before proceeding.</div>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    Are there any long-term risks or side effects from the procedure?
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                </button>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">Vasectomies are one of the safest procedures in medicine. There are no long-term side effects on sexual function, hormone levels, or overall health. Extensive research spanning decades confirms that vasectomy does not increase risk of any disease. You'll feel and perform exactly the same—minus the worry.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta" id="book">
+    <div class="container">
+        <h2>Feel calm, confident, and fully in control of your family's future today</h2>
+        <ul class="final-cta-checks">
+            <li>
+                <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                Free, no-obligation consultation
+            </li>
+            <li>
+                <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                Painless no-scalpel procedure
+            </li>
+            <li>
+                <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                Board-certified urologist with 15+ years experience
+            </li>
+            <li>
+                <svg class="check" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                Same-day recovery—back to life fast
+            </li>
+        </ul>
+        <div class="final-cta-buttons">
+            <a href="tel:5558001234" class="btn btn-white">Book a Call</a>
+            <a href="tel:5558001234" class="btn btn-outline" style="border-color: white; color: white;">Call (555) 800-1234</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-mark">CC</div>
+                    <div class="logo-text" style="color: white;">
+                        CONFIDENCE CLINIC
+                        <span style="color: rgba(255,255,255,0.6);">Dr. James Harlow MD</span>
+                    </div>
+                </div>
+                <p>Board-certified urological care trusted by thousands. Specializing in safe, comfortable vasectomy procedures with proven results.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#process">How It Works</a></li>
+                    <li><a href="#book">Book a Call</a></li>
+                    <li><a href="#">About Dr. Harlow</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:5558001234">(555) 800-1234</a></li>
+                    <li><a href="mailto:info@confidenceclinic.com">info@confidenceclinic.com</a></li>
+                    <li>123 Medical Center Dr.<br>Suite 200</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Hours</h4>
+                <ul>
+                    <li>Mon - Fri: 8am - 6pm</li>
+                    <li>Saturday: 9am - 2pm</li>
+                    <li>Sunday: Closed</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Confidence Clinic. All rights reserved. Dr. James Harlow MD. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+// FAQ Accordion
+document.querySelectorAll('.faq-question').forEach(button => {
+    button.addEventListener('click', () => {
+        const item = button.parentElement;
+        const wasOpen = item.classList.contains('active');
+        
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+        
+        if (!wasOpen) {
+            item.classList.add('active');
+        }
+    });
+});
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        
+        const target = document.querySelector(targetId);
+        if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    });
+});
+</script>
+
+</body>
+</html>
